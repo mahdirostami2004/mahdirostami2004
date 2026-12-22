@@ -5,11 +5,11 @@
 ### DATA ENGINEERING · AUTOMATION · SYSTEMS
 
 **Building reliable data systems from messy, real-world information.**
-
-[LinkedIn](https://www.linkedin.com/in/mehdi-rostami-8b7a49266) · [Telegram](https://t.me/mhdirst) · [Email](mailto:mehdirost4mi@gmail.com)
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Mehdi Rostami | Data Engineering" />
+  <img src="./assets/Mehdi Rostami GitHub Header.png" width="100%" alt="Mehdi Rostami | Data Engineering" />
 </div>
+[LinkedIn](https://www.linkedin.com/in/mehdi-rostami-8b7a49266) · [Telegram](https://t.me/mhdirst) · [Email](mailto:mehdirost4mi@gmail.com)
+
 </div>
 
 ---
